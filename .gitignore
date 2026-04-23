@@ -1,0 +1,18 @@
+# Dotfiles and dotdirs
+.*
+
+# But track .gitignore itself
+!.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+env/
+venv/
